@@ -5,6 +5,7 @@ import sys
 scripts = [
     "get_ypc_datas.py",
     "csvfix.py",
+    "mask_emails.py",  # 本文中のメールアドレスを伏せ字にする
     "upload_html.py"
 ]
 
